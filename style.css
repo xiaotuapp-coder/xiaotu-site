@@ -1,0 +1,56 @@
+:root {
+  --bg: #060608;
+  --card: rgba(255, 255, 255, 0.035);
+  --line: rgba(255, 255, 255, 0.1);
+  --ink: #f2efe7;
+  --body: #c9c6be;
+  --muted: #8a8a91;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--body);
+  font: 16px/1.65 "Schibsted Grotesk", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+}
+main { max-width: 680px; margin: 0 auto; padding: 56px 20px 80px; }
+a { color: var(--ink); text-underline-offset: 3px; }
+.mark {
+  font-family: "Playfair Display", Georgia, serif;
+  font-style: italic;
+  font-size: 30px;
+  color: var(--ink);
+  text-decoration: none;
+}
+nav { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 48px; }
+nav .links { display: flex; gap: 18px; font-size: 14px; }
+nav .links a { color: var(--muted); text-decoration: none; }
+nav .links a[aria-current] { color: var(--ink); }
+h1 { color: var(--ink); font-weight: 500; font-size: 34px; line-height: 1.2; margin: 0 0 8px; }
+h2 { color: var(--ink); font-weight: 500; font-size: 20px; margin: 40px 0 10px; }
+h3 { color: var(--ink); font-weight: 500; font-size: 16px; margin: 22px 0 4px; }
+p, li { margin: 0 0 12px; }
+ul { padding-left: 20px; }
+.lede { color: var(--muted); margin-bottom: 28px; }
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 18px 20px;
+  margin: 18px 0;
+}
+.card p:last-child, .card ul:last-child { margin-bottom: 0; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; margin: 8px 0 12px; }
+th, td { text-align: left; vertical-align: top; padding: 10px 10px 10px 0; border-bottom: 1px solid var(--line); }
+th { color: var(--ink); font-weight: 500; }
+td:first-child { color: var(--ink); width: 34%; }
+footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+@media (max-width: 520px) {
+  h1 { font-size: 28px; }
+  table, thead, tbody, tr, th, td { display: block; width: 100%; }
+  thead { display: none; }
+  td { padding: 2px 0; border: 0; }
+  td:first-child { width: 100%; padding-top: 12px; }
+  tr { border-bottom: 1px solid var(--line); padding-bottom: 10px; }
+}
